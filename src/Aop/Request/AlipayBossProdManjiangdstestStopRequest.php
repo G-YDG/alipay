@@ -1,0 +1,134 @@
+<?php
+
+namespace AlipaySdk\Aop\Request;
+
+/**
+ * ALIPAY API: alipay.boss.prod.manjiangdstest.stop request
+ *
+ * @author auto create
+ * @since 1.0, 2026-06-17 10:52:55
+ */
+class AlipayBossProdManjiangdstestStopRequest
+{
+    /**
+     * 1
+     **/
+    private $sss;
+
+    /**
+     * 1
+     **/
+    private $sssOpenid;
+
+    private $apiParas    = [];
+    private $terminalType;
+    private $terminalInfo;
+    private $prodCode;
+    private $apiVersion  = "1.0";
+    private $notifyUrl;
+    private $returnUrl;
+    private $needEncrypt = false;
+
+    public function getSss()
+    {
+        return $this->sss;
+    }
+
+    public function setSss($sss)
+    {
+        $this->sss             = $sss;
+        $this->apiParas["sss"] = $sss;
+    }
+
+    public function getSssOpenid()
+    {
+        return $this->sssOpenid;
+    }
+
+    public function setSssOpenid($sssOpenid)
+    {
+        $this->sssOpenid              = $sssOpenid;
+        $this->apiParas["sss_openid"] = $sssOpenid;
+    }
+
+    public function getApiMethodName()
+    {
+        return "alipay.boss.prod.manjiangdstest.stop";
+    }
+
+    public function getNotifyUrl()
+    {
+        return $this->notifyUrl;
+    }
+
+    public function setNotifyUrl($notifyUrl)
+    {
+        $this->notifyUrl = $notifyUrl;
+    }
+
+    public function getReturnUrl()
+    {
+        return $this->returnUrl;
+    }
+
+    public function setReturnUrl($returnUrl)
+    {
+        $this->returnUrl = $returnUrl;
+    }
+
+    public function getApiParas()
+    {
+        return $this->apiParas;
+    }
+
+    public function getTerminalType()
+    {
+        return $this->terminalType;
+    }
+
+    public function setTerminalType($terminalType)
+    {
+        $this->terminalType = $terminalType;
+    }
+
+    public function getTerminalInfo()
+    {
+        return $this->terminalInfo;
+    }
+
+    public function setTerminalInfo($terminalInfo)
+    {
+        $this->terminalInfo = $terminalInfo;
+    }
+
+    public function getProdCode()
+    {
+        return $this->prodCode;
+    }
+
+    public function setProdCode($prodCode)
+    {
+        $this->prodCode = $prodCode;
+    }
+
+    public function getApiVersion()
+    {
+        return $this->apiVersion;
+    }
+
+    public function setApiVersion($apiVersion)
+    {
+        $this->apiVersion = $apiVersion;
+    }
+
+    public function getNeedEncrypt()
+    {
+        return $this->needEncrypt;
+    }
+
+    public function setNeedEncrypt($needEncrypt)
+    {
+        $this->needEncrypt = $needEncrypt;
+    }
+
+}
